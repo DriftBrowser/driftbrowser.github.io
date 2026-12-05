@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.1",
+    "version":  "1.2.2",
     "url":  "https://driftbrowser.github.io/DriftSetup.exe",
-    "sha256":  "D550711CEA36CD793C06DDAE26F8F69689DA75D3E88C6BADA205D725FD57CB46",
-    "notes":  "Fixes Gmail and other sites that use a service worker getting stuck on \"Not connected\" with missing icons. Updated built-in help."
+    "sha256":  "D13F4CB3C45F8181AB849DCA9528490FDAB362F09CF0126E6E04F14739608274",
+    "notes":  "Tabs across the top now shrink as you open more, so every tab stays on screen."
 }
