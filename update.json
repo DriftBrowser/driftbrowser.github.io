@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "url": "https://driftbrowser.github.io/DriftSetup.exe",
-  "sha256": "D42A7B6021C61F8ED4B884966DDB8E772753DAA13F8C16BA5DF3434F82EF7945",
-  "notes": "Make it yours: theme colours, grain and rounded page frame. Tab groups in the toolbar, a coloured border on the selected tab, Ctrl+Tab by recent use, sites that never nap, automatic updates and crash reports."
+    "version":  "1.2.1",
+    "url":  "https://driftbrowser.github.io/DriftSetup.exe",
+    "sha256":  "D550711CEA36CD793C06DDAE26F8F69689DA75D3E88C6BADA205D725FD57CB46",
+    "notes":  "Fixes Gmail and other sites that use a service worker getting stuck on \"Not connected\" with missing icons. Updated built-in help."
 }
