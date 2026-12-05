@@ -57,7 +57,12 @@
 <p>Download <b>DriftSetup.exe</b> and run it. Drift installs to <code>%LocalAppData%\\Programs\\Drift</code> and adds itself to the Start menu (and, if you choose, the desktop).</p>
 <div class="note"><b>"Windows protected your PC"?</b> New programs from independent developers are shown this SmartScreen message until enough people have downloaded them. Click <b>More info</b>, then <b>Run anyway</b>. You can check the file is genuine by comparing its SHA-256 fingerprint with the one on the download page:<br><code>Get-FileHash .\\DriftSetup.exe</code></div>
 <h3>Updating</h3>
-<p>Download the newest installer and run it. It replaces the program files and keeps all your data, tabs and passwords.</p>
+<p>From version 1.2, Drift updates itself. Every few hours it asks driftbrowser.github.io for the latest version number. When there's a new one, it downloads the installer in the background, checks its SHA-256 fingerprint, and installs it the next time you close Drift. Your data, tabs and passwords stay as they are.</p>
+<ul>
+  <li>Can't wait? <b>Settings → About Drift → Restart to update</b> installs it straight away and reopens your tabs.</li>
+  <li>Prefer to choose? Turn off <b>Download and install updates automatically</b> (or even <b>Check for updates automatically</b>) in <b>Settings → General → Updates</b>, and use <b>Check now</b> when you like.</li>
+  <li>On version 1.0? Download the newest installer once and run it. From then on, updates come by themselves.</li>
+</ul>
 <h3>Uninstalling</h3>
 <p>Open <b>Windows Settings → Apps → Installed apps</b>, find <b>Drift</b> and choose <b>Uninstall</b>. Your bookmarks, passwords and history are kept in case you come back, unless you tick <b>Also erase my browsing data</b>.</p>`,
         },
@@ -83,7 +88,7 @@
         {
           id: 'tabs', title: 'Tabs', summary: 'Side or top tabs, pinning, reopening, muting and moving tabs.',
           body: `
-<p>Tabs live down the left side by default. Prefer them across the top? Press ${k('Ctrl+Shift+L')} or use <b>Settings → General → Tab layout</b>.</p>
+<p>Tabs live down the left side by default. Prefer them across the top? Press ${k('Ctrl+Shift+L')} or choose in <b>Settings → Tabs → Layout</b>. The sidebar can also sit on the right.</p>
 <ul>
   <li><b>New tab:</b> ${k('Ctrl+T')}, or the <b>+</b> button after your last tab.</li>
   <li><b>Close:</b> ${k('Ctrl+W')}, middle-click the tab, or its <b>×</b>. Closed one by mistake? ${k('Ctrl+Shift+T')} brings it back.</li>
@@ -92,7 +97,15 @@
   <li><b>Mute</b> a noisy tab with the speaker icon that appears on it.</li>
   <li><b>All tabs</b> at a glance with live previews: ${k('Ctrl+Shift+A')}.</li>
 </ul>
-<p>Right-click a tab for more: pin, open in split view, duplicate, copy link, put to sleep now, add to a group, move to another space, or close.</p>`,
+<p>Right-click a tab for more: pin, open in split view, duplicate, copy link, put to sleep now, add to a group, move to another space, or close.</p>
+<h3>Making tabs behave your way</h3>
+<p>In <b>Settings → Tabs</b>:</p>
+<ul>
+  <li><b>After closing a tab</b>, go to the tab to its left, the next one, or the one you used before.</li>
+  <li><b>New tabs go</b> next to the current tab or at the end.</li>
+  <li><b>Ctrl+Tab goes through tabs</b> in order, or by recent use: ${k('Ctrl+Tab')} jumps back to the tab you were just on, and pressing it again quickly goes further back.</li>
+</ul>
+<p>The tab you're on has a border in your accent colour. Its glow can be <b>Off</b>, <b>Subtle</b> or <b>Strong</b> in <b>Settings → Appearance → Toolbar</b>.</p>`,
         },
         {
           id: 'naps', title: 'Tab naps', summary: 'How tabs sleep to save memory, and wake exactly where you left them.',
@@ -100,7 +113,9 @@
 <p>A tab you haven't looked at for a few minutes takes a nap: Drift saves its place (the address, its back and forward history, where you had scrolled, and text you were typing in forms) and then frees the memory it was using.</p>
 <p>Click a napping tab and it wakes up where you left it. Napping tabs show a soft "asleep" status in the tab list.</p>
 <ul>
-  <li>Change how long tabs wait before napping in <b>Settings → General → Tabs nap after</b> (1 to 60 minutes).</li>
+  <li>Change how long tabs wait before napping in <b>Settings → Tabs → Tabs nap after</b> (1 to 60 minutes).</li>
+  <li><b>Keep these sites awake</b> (Settings → Tabs): add music, chat or dashboard sites, and their tabs never nap or close on their own.</li>
+  <li><b>Close tabs you haven't used for</b> 12 hours, a day or a week, or never. Pinned tabs are never closed, and ${k('Ctrl+Shift+T')} brings one back.</li>
   <li>The tab you're looking at, and the one beside it in split view, never nap.</li>
   <li>Want to free memory right now? Right-click a tab → <b>Put to sleep now</b>, or run <i>sleep the other tabs</i> from the command bar.</li>
 </ul>
@@ -112,7 +127,8 @@
 <h3>Spaces</h3>
 <p>A space is a separate set of tabs with its own colour, for example <i>Work</i>, <i>Home</i> and <i>Uni</i>. Switch with the coloured dots at the bottom of the sidebar or ${k('Ctrl+Alt+1')} to ${k('Ctrl+Alt+9')}. Each space remembers its own tabs and pins.</p>
 <h3>Tab groups</h3>
-<p>Press ${k('Ctrl+Shift+G')} (or right-click a tab → <b>Add to group</b>) to start a group. Give it a name and colour; click the group header to fold it away and unfold it again.</p>`,
+<p>Press ${k('Ctrl+Shift+G')} (or right-click a tab → <b>Add to group</b>) to start a group. Give it a name and colour; click the group header to fold it away and unfold it again.</p>
+<p>With tabs across the top, groups sit as coloured chips right after the reload button, so the tab strip stays clean. Click a chip to see its tabs and jump to one, fold the group, open a new tab in it, rename or recolour it, ungroup it, or close it.</p>`,
         },
         {
           id: 'command', title: 'Address and command bar', summary: 'One box for addresses, searches, site shortcuts and commands.',
@@ -192,10 +208,21 @@
       title: 'Make it yours',
       pages: [
         {
-          id: 'look', title: 'Theme, colour and ambient mode', summary: 'Dark, light or Windows theme, accent colours, and ambient glass.',
+          id: 'look', title: 'Make it yours: theme, colour and frame', summary: 'Theme colours and grain, page frame and corners, accent colour and ambient glass.',
           body: `
+<h3>Make it yours</h3>
+<p>Click <b>✦ Make it yours</b> on a new tab, or open <b>Settings → Appearance</b>. Everything changes live as you drag.</p>
 <ul>
-  <li><b>Theme:</b> Dark, Light, or follow Windows, in <b>Settings → General</b>.</li>
+  <li><b>Theme colour:</b> pick a preset or up to three colours on the colour wheel. The whole window is washed in them, at the <b>Intensity</b> you choose.</li>
+  <li><b>Direction:</b> turn the dial to set which way the colours flow.</li>
+  <li><b>Grain:</b> add a little texture: sand, film or paper.</li>
+  <li><b>Layout:</b> tabs down the side or across the top, with the sidebar on the left or the right.</li>
+</ul>
+<h3>Page frame and corners</h3>
+<p>In <b>Settings → Appearance → Page frame</b>, set the gap between the page and the window edge (0 to 16 pt) and how round the page's corners are (0 to 20 pt).</p>
+<h3>Theme, accent and ambient mode</h3>
+<ul>
+  <li><b>Theme:</b> Dark, Light, or follow Windows, in <b>Settings → Appearance</b>.</li>
   <li><b>Accent colour:</b> nine colours. It tints the buttons, switches and highlights, and is the colour of the space you are in.</li>
   <li><b>Ambient mode:</b> the glass around the page softly takes on the colours of the site, video or wallpaper you're looking at. Turn it off to keep the window in your accent colour.</li>
 </ul>`,
@@ -300,8 +327,10 @@
 <tr><td><code>settings.json</code></td><td>Your settings</td></tr>
 <tr><td><code>sites.json</code></td><td>Per-site zoom, styles and blocking choices</td></tr>
 <tr><td><code>WebView\\</code></td><td>Cookies, cache and site storage used by the web engine</td></tr>
+<tr><td><code>crashes\\</code></td><td>Crash reports, with addresses, names and paths taken out</td></tr>
+<tr><td><code>update\\</code></td><td>A downloaded update, waiting to be installed</td></tr>
 </tbody></table>
-<p>Drift has no account, no sync server and no telemetry. The only connections it makes on its own are to update the ad-block lists and, if you turn them on, to your search engine for suggestions.</p>`,
+<p>Drift has no account, no sync server and no telemetry. The only connections it makes on its own are to update the ad-block lists, to ask driftbrowser.github.io for the latest version number (you can turn this off in <b>Settings → General → Updates</b>) and, if you turn them on, to your search engine for suggestions.</p>`,
         },
         {
           id: 'trouble', title: 'Troubleshooting', summary: 'Fixes for the most common problems.',
@@ -314,6 +343,8 @@
 <p>Install or repair the <b>Microsoft Edge WebView2 Runtime</b> from Microsoft's website, then open Drift again.</p>
 <h3>A woken tab lost what I typed</h3>
 <p>Drift restores typed text in ordinary form fields. Some sites build their own editors that can't be restored; for those, raise <b>Tabs nap after</b> in Settings.</p>
+<h3>Drift crashed</h3>
+<p>Drift saves a report on your PC, in <code>%LocalAppData%\\Drift\\crashes</code>, with the addresses you visited, your name and your file paths taken out. The next time it opens, it offers to <b>Report</b> it: that opens a ready-made GitHub issue you can read before you send it. Nothing is sent unless you send it. You'll find the same in <b>Settings → About Drift → Problem reports</b>.</p>
 <h3>Text is too big or too small</h3>
 <p>Use ${k('Ctrl++')}, ${k('Ctrl+−')} and ${k('Ctrl+0')}; the badge in the address bar shows the current zoom.</p>`,
         },

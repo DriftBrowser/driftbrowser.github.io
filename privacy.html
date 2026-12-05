@@ -60,7 +60,7 @@ footer a{color:inherit}
 
 <main>
   <h1>Privacy policy</h1>
-  <p class="date">Last updated 4 December 2026. Applies to Drift for Windows and Drift for Mac.</p>
+  <p class="date">Last updated 5 December 2026. Applies to Drift for Windows and Drift for Mac.</p>
 
   <p class="short"><strong>In short:</strong> Drift has no account, no analytics, no telemetry and no ads. We don't collect, see, sell or share anything you do in Drift. Your data stays on your computer.</p>
 
@@ -80,6 +80,7 @@ footer a{color:inherit}
     <li><strong>Your search engine</strong> (DuckDuckGo by default) when you search. If search suggestions are on, what you type in the address bar is sent to that search engine to get suggestions. You can turn suggestions off in Settings.</li>
     <li><strong>Ad-block list servers</strong> (easylist.to and pgl.yoyo.org) to download updated block lists. Only the list file is requested; nothing about you is sent. You can turn list updates off in Settings.</li>
     <li><strong>Microsoft Defender SmartScreen</strong> (Windows only, if turned on in Settings) checks pages and downloads for malware and phishing. This is a Microsoft service, covered by the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft Privacy Statement</a>.</li>
+    <li><strong>driftbrowser.github.io</strong> (Windows, installer version) every few hours, to read the latest version number and, if there is a new version, to download it. The request contains no ID, cookie or information about you or your browsing. You can turn update checks and automatic downloads off in Settings → General → Updates. The Microsoft Store version is updated by the Store instead.</li>
     <li><strong>The Chrome Web Store</strong> (Windows only), only when you choose to install an extension from it.</li>
   </ul>
   <p>Drift for Windows shows pages with Microsoft Edge WebView2, and Drift for Mac uses Apple's WebKit. Those engines are parts of Windows and macOS, and their makers' own privacy statements apply to them.</p>
@@ -87,11 +88,16 @@ footer a{color:inherit}
   <h2>What we never do</h2>
   <ul>
     <li>No sign-in or account.</li>
-    <li>No analytics, crash reporting or usage tracking.</li>
+    <li>No analytics or usage tracking.</li>
+    <li>No automatic crash reporting. See below.</li>
     <li>No selling or sharing of data. We never receive your data, so there is nothing to sell or share.</li>
     <li>No ads.</li>
   </ul>
   <p>Drift also blocks known trackers and sends the Global Privacy Control signal, which asks websites not to sell or share your data.</p>
+
+  <h2>Crash reports</h2>
+  <p>If Drift crashes, it saves a report on your own computer (in %LocalAppData%\Drift\crashes on Windows). Before saving, it removes the web addresses you visited, email addresses, your user name and your file paths. The report contains the Drift, Windows and web engine versions and the technical error.</p>
+  <p>Nothing is sent automatically. The next time Drift opens, it offers to report the crash: if you click <strong>Report</strong>, it opens a pre-filled issue on GitHub that you can read and edit, and it is only sent if you submit it there. GitHub issues are public and are covered by <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. You can turn the offer off in Settings → About Drift.</p>
 
   <h2>Children</h2>
   <p>Drift doesn't collect personal information from anyone, including children under 13.</p>
