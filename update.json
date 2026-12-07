@@ -1,6 +1,6 @@
 {
-    "version":  "1.2.2",
+    "version":  "3.2.0",
     "url":  "https://driftbrowser.github.io/DriftSetup.exe",
-    "sha256":  "D13F4CB3C45F8181AB849DCA9528490FDAB362F09CF0126E6E04F14739608274",
-    "notes":  "Tabs across the top now shrink as you open more, so every tab stays on screen."
+    "sha256":  "3BE9A74F1793409534304D167224636CD8424D628D2DC38F5A1892E902B04ADB",
+    "notes":  "Drift 3.2: Custom Downloads with 4x boost, built-in Inspect drawer, New Tab Notepad & customizable Clock, Install Sites as Apps, Widevine DRM, resizable sidebar, fullscreen taskbar/Dock fix, and Obsidian & Ember setup."
 }
