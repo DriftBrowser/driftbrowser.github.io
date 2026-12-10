@@ -3,27 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drift Browser 3.7 – Free, Fast &amp; Private Browser for Windows &amp; macOS</title>
-<meta name="description" content="Drift 3.7 is a free, lightweight browser for Windows and macOS. Separate OAuth sign-in windows, 11 GB+ resumable downloads with copy link,  bookmark folders &amp; password details, inspect drawer, ad blocker, and sleeping tabs.">
+<title>Drift Browser – Free, Fast &amp; Private Browser for Windows &amp; macOS</title>
+<meta name="description" content="Drift is a free, private web browser for Windows and macOS. It blocks ads and trackers, puts idle tabs to sleep to save memory, and keeps your passwords on your own computer.">
 <link rel="canonical" href="https://driftbrowser.github.io/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Drift Browser">
-<meta property="og:title" content="Drift Browser 3.7 – Free, Fast &amp; Private Browser for Windows &amp; macOS">
-<meta property="og:description" content="Separate OAuth sign-in windows, multi-GB downloads, bookmarks &amp; password details, inspect drawer, web apps, ad blocker, and sleeping tabs — for Windows, Microsoft Store, and macOS.">
+<meta property="og:title" content="Drift Browser – Free, Fast &amp; Private Browser for Windows &amp; macOS">
+<meta property="og:description" content="A small, quiet web browser that blocks ads, naps idle tabs and keeps your data on your own computer. Free for Windows and macOS.">
 <meta property="og:url" content="https://driftbrowser.github.io/">
 <meta property="og:image" content="https://driftbrowser.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Drift Browser 3.7 – Free, Fast &amp; Private Browser for Windows &amp; macOS">
+<meta name="twitter:title" content="Drift Browser – Free, Fast &amp; Private Browser for Windows &amp; macOS">
 <meta name="twitter:description" content="A fast, private browser for Windows, Microsoft Store, and macOS. Free, zero telemetry, zero ads.">
 <meta name="twitter:image" content="https://driftbrowser.github.io/og.png">
 <meta name="theme-color" content="#6b4eff">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"SoftwareApplication","name":"Drift Browser","alternateName":"Drift","url":"https://driftbrowser.github.io/","image":"https://driftbrowser.github.io/logo-256.png","screenshot":"https://driftbrowser.github.io/og.png","description":"Drift 3.7 is a free, lightweight and private web browser for Windows and macOS with separate third-party sign-in windows, multi-gigabyte resumable downloads with copy link, bookmarks & password details, resizable sidebar, ad blocking, and sleeping tabs.","applicationCategory":"BrowserApplication","operatingSystem":"Windows 10, Windows 11, macOS 13+","softwareVersion":"3.7.0","downloadUrl":"https://driftbrowser.github.io/DriftSetup.exe","sameAs":["https://apps.microsoft.com/detail/9p3c83rkqr09","https://github.com/haaardikkk/drift-macos"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+{"@type":"SoftwareApplication","name":"Drift Browser","alternateName":"Drift","url":"https://driftbrowser.github.io/","image":"https://driftbrowser.github.io/logo-256.png","screenshot":"https://driftbrowser.github.io/og.png","description":"Drift is a free, lightweight and private web browser for Windows and macOS that blocks ads and trackers, puts idle tabs to sleep and keeps your data on your own computer.","applicationCategory":"BrowserApplication","operatingSystem":"Windows 10, Windows 11, macOS 13+","softwareVersion":"3.8.0","downloadUrl":"https://driftbrowser.github.io/DriftSetup.exe","sameAs":["https://apps.microsoft.com/detail/9p3c83rkqr09","https://github.com/haaardikkk/drift-macos"],"isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
 {"@type":"WebSite","name":"Drift Browser","alternateName":"Drift","url":"https://driftbrowser.github.io/"}
 ]}
 </script>
@@ -76,8 +76,6 @@ a{color:inherit}
 .plat-tabs button.on{background:var(--ink);color:#fff}
 .plat-tabs button .mini-rec{font-size:10px;padding:2px 6px;border-radius:99px;background:var(--ember);color:#fff;font-weight:700;letter-spacing:.03em;text-transform:uppercase}
 .dl-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.store-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-radius:14px;background:#f8f7ff;border:1px solid var(--line);flex-wrap:wrap}
-.store-row small{display:block;color:var(--muted);font-size:12.5px}
 .hash-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .copy-btn{font:600 12px var(--font);padding:4px 9px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
 .copy-btn:hover{border-color:var(--violet)}
@@ -353,9 +351,6 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--muted)}
 footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 /* ── 1.2: "New in 1.2" pill, Make it yours demo, what's new grid ── */
 .links a{white-space:nowrap}
-.newpill{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:6px 14px 6px 6px;border-radius:99px;background:var(--field);color:var(--ink);font:600 14px var(--font);text-decoration:none;border:1px solid var(--line);transition:transform .2s}
-.newpill:hover{transform:translateY(-1px)}
-.newpill b{background:var(--violet);color:#fff;border-radius:99px;padding:3px 10px;font-size:12px}
 .yours{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center;margin-top:40px}
 .yw{--tint:transparent;--tint2:transparent;--tA:0;--grain:0;--f:10px;--r:14px;--acc:#6b4eff;position:relative;aspect-ratio:16/10.5;border-radius:22px;overflow:hidden;background:#ecebf3;border:1px solid var(--line);box-shadow:0 40px 80px -44px rgba(45,30,120,.55);display:grid;grid-template-columns:27% 1fr;grid-template-rows:1fr;transition:grid-template-columns .45s cubic-bezier(.3,1.2,.5,1)}
 .yw::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--tint),var(--tint2));opacity:var(--tA);transition:opacity .35s,background .35s;pointer-events:none}
@@ -392,18 +387,22 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 .yseg button{font:600 13px var(--font);border:0;background:none;padding:8px 14px;border-radius:9px;color:var(--muted);cursor:pointer;min-height:38px}
 .yseg button.on{background:var(--ink);color:#fff}
 .yrow{display:flex;gap:18px;flex-wrap:wrap}
-.newgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
-.nf{border-radius:20px;background:var(--field);padding:22px;display:flex;flex-direction:column;gap:8px}
-.nf svg{width:30px;height:30px;padding:6px;border-radius:9px;background:#fff;color:var(--violet);box-shadow:0 6px 16px -10px rgba(45,30,120,.5)}
-.nf b{font-size:16px;margin-top:6px}
-.nf span{color:var(--muted);font-size:14.5px;line-height:1.55}
 .pnote{margin-top:28px;color:#c3bce4;font-size:14.5px;max-width:760px}
-@media(max-width:900px){.yours{grid-template-columns:minmax(0,1fr)}.newgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.yours{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.newgrid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:900px){.napgrid,.demo,.wallbox,.givegrid{grid-template-columns:minmax(0,1fr)}.demo.flip>:first-child{order:0}.tiles6{grid-template-columns:repeat(2,minmax(0,1fr))}.pstat{grid-template-columns:repeat(2,minmax(0,1fr))}.nap{height:auto}.nap .pin{position:static;height:auto;padding-block:64px}}
 @media(max-width:1100px){.toggle{position:static;margin:0 auto 16px;width:max-content}}
 @media(max-width:640px){.links{display:none}.nt-notes{display:none}.win{--sb:56px;height:440px}.win.top{--sb:0px}.sb .t,.sb .pill,.grp,.pins i:nth-child(n+2){display:none}.pins{grid-template-columns:1fr}.tab{justify-content:center;padding:0}.toggle{position:static;margin:0 auto 14px;width:max-content}.strip .tb span{display:none}.tiles6{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){[data-r]{opacity:1;transform:none;transition:none}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* clean first screen */
+.hero{padding-top:clamp(64px,11vh,128px)}
+.hero .sub{margin:22px auto 34px}
+.os-note{margin-top:18px;font-size:14px}
+.os-note a{color:var(--violet);font-weight:600;text-decoration:none}
+.os-note a:hover{text-decoration:underline;text-underline-offset:3px}
+.stage{margin-top:clamp(84px,11vh,128px)}
+@media(max-width:1100px){.stage{margin-top:48px}}
+@media(max-width:640px){.nav #nav-dl{margin-left:auto}}
 </style>
 </head>
 <body>
@@ -424,8 +423,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <header id="hdr">
   <nav class="nav">
     <a class="brand" href="#top"><img src="logo-64.png" alt="">Drift</a>
-    <div class="links"><a href="#naps">Naps</a><a href="#little">Features</a><a href="#yours">Themes</a><a href="#new">New in 3.7</a><a href="#walls">Wallpapers</a><a href="#privacy">Privacy</a><a href="docs.html">Docs</a></div>
-    <a class="btn pp coffee" href="https://buymeacoffee.com/haaardikkk" target="_blank" rel="noopener" title="Buy me a coffee"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></svg><span>Buy me a coffee</span></a>
+    <div class="links"><a href="#little">Features</a><a href="#yours">Themes</a><a href="#privacy">Privacy</a><a href="docs.html">Docs</a><a href="#support">Support</a></div>
     <a class="btn go" id="nav-dl" href="DriftSetup.exe">Download</a>
   </nav>
 </header>
@@ -433,16 +431,13 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 <main id="top">
 <section class="band hero">
   <div class="wrap">
-    <a class="newpill" href="#new" data-r><b style="background:var(--ember)">3.7</b>Separate sign-in windows, 11 GB+ resumable downloads,  bookmarks &amp; password details</a>
     <h1 data-r>Browse <span class="rotor" id="rotor"><span class="streak" aria-hidden="true"><i></i><i></i><i></i></span><span class="w">lighter</span><span class="lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg></span><span class="dot">.</span></span></h1>
     <p class="sub" data-r="2">A small, quiet web browser for Windows and macOS.</p>
     <div class="row" id="hero-dl" data-r="3">
-      <a class="btn go" id="hero-primary" href="DriftSetup.exe"><span id="hero-primary-ico"></span><span id="hero-primary-txt">Download for Windows</span><span class="rec-pill">Recommended</span></a>
+      <a class="btn go" id="hero-primary" href="DriftSetup.exe"><span id="hero-primary-ico"></span><span id="hero-primary-txt">Download for Windows</span></a>
       <a class="btn ms" id="hero-store" href="https://apps.microsoft.com/detail/9p3c83rkqr09" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8.5" height="8.5" rx="1.2" fill="#F25022"/><rect x="12.5" y="3" width="8.5" height="8.5" rx="1.2" fill="#7FBA00"/><rect x="3" y="12.5" width="8.5" height="8.5" rx="1.2" fill="#00A4EF"/><rect x="12.5" y="12.5" width="8.5" height="8.5" rx="1.2" fill="#FFB900"/></svg><span>Microsoft Store</span></a>
-      <a class="btn alt" id="hero-other" href="Drift-3.7.0-mac.dmg"><span id="hero-other-txt">macOS (.dmg)</span></a>
     </div>
-    <p class="os-note" data-r="3"><span id="os-hint">Checking your device…</span><button type="button" id="os-flip">Switch platform</button></p>
-    <div class="chips" data-r="3"><span class="chip" id="chip-size"><b>16.3 MB</b> installer</span><span class="chip">Windows 10/11 &amp; macOS 13+</span><span class="chip">Microsoft Store</span><span class="chip">No account · No ads</span></div>
+    <p class="os-note" data-r="3"><span id="os-hint">Free for Windows 10 and 11.</span> <a id="hero-other" href="Drift-3.7.0-mac.dmg">Get it for macOS</a></p>
 
     <div class="stage" data-r>
       <div class="toggle" role="group" aria-label="Tab layout">
@@ -481,7 +476,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
               <div class="clock">9:41</div>
               <div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>Search or type an address</div>
               <div class="tiles"><span><svg class="lg"><use href="#google"/></svg></span><span><svg class="lg"><use href="#youtube"/></svg></span><span><svg class="lg"><use href="#figma"/></svg></span><span><svg class="lg"><use href="#spotify"/></svg></span><span><svg class="lg"><use href="#netflix"/></svg></span><span><svg class="lg"><use href="#wiki"/></svg></span></div>
-              <div class="nt-notes"><b><span>Notepad</span><span style="color:var(--ember)">Clipboard · 2 pins</span></b><span>Launch checklist · v3.2</span></div>
+              <div class="nt-notes"><b><span>Notepad</span><span style="color:var(--ember)">Clipboard · 2 pins</span></b><span>Launch checklist</span></div>
             </div>
           </div>
         </div>
@@ -510,7 +505,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap demo">
     <div>
       <h2 data-r>Ads bounce off.</h2>
-      <p class="sub" style="margin-top:14px" data-r="2">Trackers are stopped before they leave your PC. The site itself still loads.</p>
+      <p class="sub" style="margin-top:14px" data-r="2">Ads, trackers and pop-ups are stopped before they load. One click turns it off for a site you want to support.</p>
     </div>
     <div class="box" data-r data-play>
       <div class="lane">
@@ -531,7 +526,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap demo flip">
     <div>
       <h2 data-r>Passwords stay home.</h2>
-      <p class="sub" style="margin-top:14px" data-r="2">Suggested when you click. Encrypted locally (Windows DPAPI &amp; Hello · macOS CryptoKit &amp; Touch ID). Never uploaded.</p>
+      <p class="sub" style="margin-top:14px" data-r="2">Suggested when you click. Encrypted on your own computer, unlocked with Windows Hello or Touch ID, and never uploaded.</p>
     </div>
     <div class="box" data-r id="pwbox">
       <div class="form">
@@ -592,23 +587,6 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
 </section>
 
-<section class="band" id="new" style="padding-top:0">
-  <div class="wrap">
-    <h2 data-r>New in 3.7.</h2>
-    <div class="newgrid">
-      <div class="nf" data-r="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 12h6"/><path d="M12 9v6"/></svg><b>Separate Sign-In Windows</b><span>Google, Apple &amp; Microsoft logins open in a dedicated popup window that closes cleanly after sign-in without touching your tabs.</span></div>
-      <div class="nf" data-r="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg><b>11 GB+ Resumable Downloads &amp; Copy Link</b><span>Multi-gigabyte downloads stream with zero 30-min timeout, auto-retry chunks, persist links until complete, and let you copy links anytime.</span></div>
-      <div class="nf" data-r="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg><b>Bookmarks Manager</b><span>Create &amp; rename folders, edit bookmark names and URLs, and drag or pick folders to organize your library effortlessly.</span></div>
-      <div class="nf" data-r="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M17 6l3 3"/></svg><b>Password Details &amp; Editor</b><span>Inspect saved websites, usernames, revealed passwords (with Touch ID / Windows Hello), copy credentials, and edit entries anytime.</span></div>
-      <div class="nf" data-r="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg><b>Safe Last-Tab &amp; Resizable Sidebar</b><span>Closing all tabs opens a fresh New Tab instead of quitting Drift — plus drag the sidebar edge freely like Split View.</span></div>
-      <div class="nf" data-r="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg><b>Custom Inspect Console &amp; Web Apps</b><span>Explore elements, styles &amp; console logs in Drift’s obsidian drawer, and install sites as standalone desktop apps.</span></div>
-      <div class="nf" data-r="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c2.2 0 4 1.6 4 3.6 0 .4-.1.8-.2 1.1"/><path d="M18.5 16.5c-.8 1.9-1.9 3.5-3.4 3.5-1.1 0-1.5-.7-3.1-.7s-2 .7-3.1.7c-1.5 0-2.8-1.7-3.6-3.7-1.5-3.6-.5-8.8 2.7-8.9 1.3 0 2.3.8 3.2.8.8 0 2-.9 3.6-.8 1.3.1 2.4.7 3.1 1.7-2.7 1.6-2.2 5.4.6 6.4z"/></svg><b>macOS + Microsoft Store + EXE</b><span>Universal Apple Silicon &amp; Intel .dmg with CryptoKit + Touch ID, Microsoft Store MSIX, and signed Windows installer.</span></div>
-      <div class="nf" data-r="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg><b>Widevine DRM &amp; Fullscreen Bar</b><span>Netflix &amp; Spotify playback out of the box, plus smart fullscreen taskbar/Dock auto-reveal on Windows and macOS.</span></div>
-      <div class="nf" data-r="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 9.4 8 11 4.5-1.6 8-6 8-11V5z"/></svg><b>Security &amp; Leak Hardening</b><span>Stricter credential origin matching on shared hosts, sanitized popup schemes, and automatic timer/buffer cleanup.</span></div>
-    </div>
-  </div>
-</section>
-
 <section class="band" id="walls" style="padding-top:0">
   <div class="wrap">
     <h2 data-r>Every new tab, yours.</h2>
@@ -639,22 +617,18 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   <div class="wrap givegrid">
     <div class="card" data-r id="download">
       <img src="logo-256.png" alt="Drift browser logo">
-      <h2 style="font-size:clamp(30px,3.6vw,44px)">Get Drift 3.7.</h2>
+      <h2 style="font-size:clamp(30px,3.6vw,44px)">Get Drift.</h2>
       <div class="plat-tabs" role="tablist" aria-label="Operating system">
-        <button type="button" class="on" data-plat="win" role="tab" aria-selected="true">Windows <span class="mini-rec" id="rec-win">Recommended</span></button>
-        <button type="button" data-plat="mac" role="tab" aria-selected="false">macOS <span class="mini-rec" id="rec-mac" hidden>Recommended</span></button>
+        <button type="button" class="on" data-plat="win" role="tab" aria-selected="true">Windows</button>
+        <button type="button" data-plat="mac" role="tab" aria-selected="false">macOS</button>
       </div>
-      <p class="sub" id="dl-sub">One installer, no admin prompt — or get it signed and auto-updated on Microsoft Store.</p>
+      <p class="sub" id="dl-sub">One installer, no admin needed. Updates itself.</p>
       <div class="dl-actions">
         <a class="btn go" id="card-dl-btn" href="DriftSetup.exe"><span id="card-dl-ico"></span><span id="card-dl-txt">Download DriftSetup.exe</span></a>
         <a class="btn ms" id="card-ms-btn" href="https://apps.microsoft.com/detail/9p3c83rkqr09" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8.5" height="8.5" rx="1.2" fill="#F25022"/><rect x="12.5" y="3" width="8.5" height="8.5" rx="1.2" fill="#7FBA00"/><rect x="3" y="12.5" width="8.5" height="8.5" rx="1.2" fill="#00A4EF"/><rect x="12.5" y="12.5" width="8.5" height="8.5" rx="1.2" fill="#FFB900"/></svg>Get it from Microsoft Store</a>
       </div>
-      <div class="store-row" id="store-row">
-        <div><strong style="font-size:14px">Microsoft Store Edition (MSIX)</strong><small>Zero SmartScreen prompt · auto-updates via Windows Store</small></div>
-        <a href="https://apps.microsoft.com/detail/9p3c83rkqr09" target="_blank" rel="noopener" style="font:600 13.5px var(--font);color:var(--violet);text-decoration:none">Open in Store →</a>
-      </div>
       <div class="hash-row">
-        <p class="hash" id="dl-hash-meta">Version 3.7.0 · 16.3 MB · SHA-256 <code id="dl-sha">E7759D43CC185410D4EC3B44172C5C4401B8762F4852A3FE7DFD24F6C7703D43</code></p>
+        <p class="hash" id="dl-hash-meta">Version 3.8.0 · 16.4 MB · SHA-256 <code id="dl-sha">FB92B8BCFAA61D373087040D9F3A7E1AB7412B5EE9F06E5E090EFE70DC452829</code></p>
         <button type="button" class="copy-btn" id="copy-sha">Copy SHA-256</button>
       </div>
     </div>
@@ -750,31 +724,27 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
         file: 'DriftSetup.exe',
         heroBtn: 'Download for Windows',
         navBtn: 'Download for Windows',
-        otherBtn: 'macOS (.dmg)',
+        otherBtn: 'Get it for macOS',
         otherFile: 'Drift-3.7.0-mac.dmg',
-        hint: 'Recommended for Windows 10 & 11 (64-bit, 16.3 MB) — or get it via Microsoft Store',
-        flip: 'Switch to macOS',
-        chip: '<b>16.3 MB</b> installer',
-        sub: 'One installer, no admin prompt — or get it signed and auto-updated on Microsoft Store.',
+        hint: 'Free for Windows 10 and 11.',
+        sub: 'One installer, no admin needed. Updates itself.',
         cardBtn: 'Download DriftSetup.exe',
         ico: WIN_ICO,
-        meta: 'Version 3.7.0 · 16.3 MB · SHA-256 ',
-        sha: 'E7759D43CC185410D4EC3B44172C5C4401B8762F4852A3FE7DFD24F6C7703D43',
+        meta: 'Version 3.8.0 · 16.4 MB · SHA-256 ',
+        sha: 'FB92B8BCFAA61D373087040D9F3A7E1AB7412B5EE9F06E5E090EFE70DC452829',
       },
       mac: {
         file: 'Drift-3.7.0-mac.dmg',
         heroBtn: 'Download for macOS',
         navBtn: 'Download for Mac',
-        otherBtn: 'Windows (.exe)',
+        otherBtn: 'Get it for Windows',
         otherFile: 'DriftSetup.exe',
-        hint: 'Recommended for macOS 13+ · Universal binary for Apple Silicon & Intel (3.7 MB)',
-        flip: 'Switch to Windows',
-        chip: '<b>3.7 MB</b> Universal DMG',
-        sub: 'Universal macOS build (Apple Silicon & Intel, macOS 13+). Drag Drift to Applications. On first open, click Done and allow via System Settings → Privacy & Security → Open Anyway.',
+        hint: 'Free for macOS 13 and newer.',
+        sub: 'For Apple silicon and Intel. Drag Drift to Applications. The first time, macOS asks you to allow it: System Settings → Privacy & Security → Open Anyway.',
         cardBtn: 'Download Drift-3.7.0-mac.dmg',
         ico: MAC_ICO,
         meta: 'Version 3.7.0 · 3.7 MB · SHA-256 ',
-        sha: '2EFA556EA6261F728706530249772F06857FFECC6D658A3875798A30C046C94D',
+        sha: '0160E3D4DC557B705748BA45420C96E179064089932DA7C3A8C1FF3745F6AE7D',
       },
     };
     const qs = new URLSearchParams(location.search).get('os');
@@ -791,21 +761,16 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       $('#hero-primary-ico').innerHTML = m.ico;
       $('#hero-primary-txt').textContent = m.heroBtn;
       $('#hero-other').href = m.otherFile;
-      $('#hero-other-txt').textContent = m.otherBtn;
+      $('#hero-other').textContent = m.otherBtn;
       $('#hero-store').style.display = os === 'win' ? '' : 'none';
       $('#os-hint').textContent = m.hint;
-      $('#os-flip').textContent = m.flip;
-      $('#chip-size').innerHTML = m.chip;
 
       $('#dl-sub').textContent = m.sub;
       $('#card-dl-btn').href = m.file;
       $('#card-dl-ico').innerHTML = m.ico;
       $('#card-dl-txt').textContent = m.cardBtn;
       $('#card-ms-btn').style.display = os === 'win' ? '' : 'none';
-      $('#store-row').style.display = os === 'win' ? '' : 'none';
       $('#dl-hash-meta').innerHTML = `${m.meta}<code id="dl-sha">${m.sha}</code>`;
-      $('#rec-win').hidden = detected !== 'win';
-      $('#rec-mac').hidden = detected !== 'mac';
       document.querySelectorAll('[data-plat]').forEach((b) => {
         const on = b.dataset.plat === os;
         b.classList.toggle('on', on);
@@ -813,7 +778,6 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       });
     }
 
-    $('#os-flip').addEventListener('click', () => apply(current === 'win' ? 'mac' : 'win'));
     document.querySelectorAll('[data-plat]').forEach((b) => b.addEventListener('click', () => apply(b.dataset.plat)));
     $('#copy-sha').addEventListener('click', async () => {
       const btn = $('#copy-sha');

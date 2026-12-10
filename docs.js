@@ -33,9 +33,9 @@
       title: 'Getting started',
       pages: [
         {
-          id: 'welcome', title: 'Welcome to Drift', summary: 'What Drift 3.7 is and what it needs on Windows and macOS.',
+          id: 'welcome', title: 'Welcome to Drift', summary: 'What Drift is and what it needs on Windows and macOS.',
           body: `
-<p>Drift 3.7 is a small, quiet web browser for <b>Windows</b> and <b>macOS</b>. It blocks ads and trackers out of the box, lets idle tabs nap to save memory, handles multi-gigabyte (10 GB+) downloads with 4× resumable boost and link copying, opens third-party Google/Apple/Microsoft logins in a clean separate sign-in window, gives you Brave-inspired bookmark folders and full password detail inspection, and keeps everything encrypted locally with zero telemetry.</p>
+<p>Drift is a small, quiet web browser for <b>Windows</b> and <b>macOS</b>. It blocks ads and trackers out of the box, lets idle tabs nap to save memory, handles multi-gigabyte (10 GB+) downloads with 4× resumable boost and link copying, opens third-party Google/Apple/Microsoft logins in a clean separate sign-in window, gives you bookmark folders and full password detail inspection, and keeps everything encrypted locally with zero telemetry.</p>
 <p>On Windows, Drift uses Microsoft's WebView2 engine; on macOS, it pairs Apple's WebKit engine with a native Swift &amp; Liquid Glass interface.</p>
 <h3>What you need</h3>
 <ul>
@@ -281,7 +281,9 @@
 <p>Drift blocks ads, trackers, cryptominers and known malware hosts before they load, using community block lists that update themselves in the background. The shield on the new tab counts how many it has stopped.</p>
 <ul>
   <li>Turn blocking on or off in <b>Settings → Privacy & security</b>.</li>
-  <li>If a site breaks or asks you to turn off your ad blocker, click the lock in the address bar and switch off <b>Block ads and trackers here</b> for just that site.</li>
+  <li><b>Windows:</b> click the shield in the address bar to see what was blocked, or to turn <b>Shields</b> off for just that site. There you can also block scripts, allow pop-ups, or have Drift forget the site when you close it.</li>
+  <li><b>macOS:</b> click the lock in the address bar and switch off <b>Block ads and trackers here</b>.</li>
+  <li><b>Windows:</b> Drift also removes tracking tags from links and stops pop-ups you didn't click for.</li>
   <li>Drift also tells every site you don't want to be sold or shared (Global Privacy Control).</li>
 </ul>`,
         },
@@ -355,7 +357,7 @@
           id: 'trouble', title: 'Troubleshooting', summary: 'Fixes for the most common problems.',
           body: `
 <h3>A site doesn't work properly</h3>
-<p>Click the lock in the address bar and turn off <b>Block ads and trackers here</b>, then reload. If it still fails, try <b>Forget this site's cookies</b>.</p>
+<p>On Windows, click the shield in the address bar and turn <b>Shields</b> off. On macOS, click the lock and turn off <b>Block ads and trackers here</b>. Then reload. If it still fails, try <b>Forget this site's cookies</b>.</p>
 <h3>A site says it isn't secure and won't open</h3>
 <p>HTTPS-only mode stopped an insecure page. The warning page lets you continue once if you trust the site.</p>
 <h3>Drift won't start, or pages are blank</h3>

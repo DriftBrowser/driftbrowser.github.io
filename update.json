@@ -1,6 +1,6 @@
 {
-    "version":  "3.7.0",
+    "version":  "3.8.0",
     "url":  "https://driftbrowser.github.io/DriftSetup.exe",
-    "sha256":  "E7759D43CC185410D4EC3B44172C5C4401B8762F4852A3FE7DFD24F6C7703D43",
-    "notes":  "Drift 3.7: Separate third-party sign-in windows, 11 GB+ resumable downloads with Copy Link, Brave-style bookmarks folders & editor, password detail inspector, and safe last-tab close."
+    "sha256":  "FB92B8BCFAA61D373087040D9F3A7E1AB7412B5EE9F06E5E090EFE70DC452829",
+    "notes":  "Drift 3.8: a much stronger ad blocker with a switch for every site, fewer pop-ups, better downloads and bookmarks, and a fix for Drift closing when a page closed its own tab."
 }
